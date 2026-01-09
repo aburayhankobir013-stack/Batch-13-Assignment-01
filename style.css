@@ -222,3 +222,47 @@ body{
   letter-spacing: -1px;
 }
 
+.cta-section{
+  width: 100%;
+  height: 80vh;
+  background-color: dodgerblue;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 2rem;
+}
+.cta-section h2{
+  font-size: 3.5rem;
+  letter-spacing: -2px;
+}
+.cta-section p{
+  font-size: 1.5rem;
+  letter-spacing: -1px;
+  color: grey;
+  padding: 0 40rem;
+  text-align: center;
+}
+.cta-button button{
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  border: none;
+  border-radius: 5px;
+  padding: 1rem 1.5rem;
+  font-size: 1.5rem;
+  letter-spacing: -1px;
+  background-color: #096909;
+  color: white;
+  font-weight: 600;
+}
+.cta-section ul{
+  list-style-position: inside;
+  display: flex;
+  gap: 0.5rem;
+  font-size: 1.5rem;
+  letter-spacing: -1px;
+}
+.cta-section ul .list-style-none{
+  list-style: none;
+}
