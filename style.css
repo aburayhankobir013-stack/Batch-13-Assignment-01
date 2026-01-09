@@ -13,11 +13,9 @@ body{
   font-family: sans-serif;
 }
 .container{
-  max-width: 1200px;
-  margin: auto;
+  width: 100%;
 }
 .nav-bar{
-  background-color: aqua;
   width: 100%;
   height: 7.5rem;
   display: flex;
@@ -42,9 +40,14 @@ body{
   font-size: 1.5rem;
   font-weight: 600;
   border: none;
-  background-color: #096909;
-  color: wheat;
+  background-color: #0D4715;
+  box-shadow: 0 5px 7px rgba(0,0,0,0.5);
+  cursor: pointer;
+  color: #e2d0af;
   border-radius: 5px;
+}
+.nav-bar .btn button:hover{
+  background-color: #073b0e;
 }
 .hero-section{
   width: 100%;
@@ -67,6 +70,12 @@ body{
   font-weight: 600;
   padding: 1rem;
   border-radius: 1rem;
+  background-color: #cadfcd;
+  box-shadow: 0 5px 7px rgba(0,0,0,0.5);
+  cursor: pointer;
+}
+.first-btn button:hover{
+  background-color: #909e92;
 }
 .title h1{
   text-align: center;
@@ -74,14 +83,14 @@ body{
   letter-spacing: -2px;
 }
 .title h1 span{
-  color: #2ab82a;
+  color: #0a881d;
 }
 .text-content p{
   text-align: center;
   font-size: 1.6rem;
   line-height: 2;
   letter-spacing: -1px;
-  color: grey;
+  color: #dbc0c0;
   padding: 0 30rem;
 }
 .second-btn{
@@ -100,11 +109,15 @@ body{
   font-size: 1.5rem;
   letter-spacing: -1px;
   border-radius: 5px;
-  background-color: #2ab82a;
-  color: wheat;
+  background-color: #0D4715;
+  color: #ece4d4;
   border: none;
   padding: 1.5rem;
   font-weight: 600;
+  cursor: pointer;
+}
+.second-btn .left-btn:hover{
+  background-color: #03380a;
 }
 .second-btn .right-btn{
   display: flex;
@@ -115,14 +128,17 @@ body{
   letter-spacing: -1px;
   border-radius: 5px;
   background-color: transparent;
-  border: 2px solid wheat;
-  color: wheat;
+  border: 2px solid #e0d7c8;
+  color: #f0e5d2;
   padding: 1.5rem;
   font-weight: 600;
+  cursor: pointer;
+}
+.second-btn .right-btn:hover{
+  background-color: #0a0602;
 }
 .card-section{
   margin-bottom: 5rem;
-  background-color: green;
   width: 100%;
   height: 80vh;
 }
@@ -131,6 +147,7 @@ body{
   letter-spacing: -2px;
   text-align: center;
   padding-top: 5rem;
+  color: #36656B;
 }
 .card-section .card-section-paragraph{
   font-size: 1.6rem;
@@ -150,7 +167,6 @@ body{
   display: flex;
   flex-direction: column;
   align-items: center;
-  /* background-color: aqua; */
   width: 25rem;
   padding: 2rem 1rem;
   gap: 1rem;
@@ -165,7 +181,7 @@ body{
   text-align: center;
   letter-spacing: -1px;
   font-weight: 600;
-  color: gray;
+  color: #2c2323;
 }
 .card-one img, .card-two img, .card-three img, .card-four img{
   border-radius: 50%;
@@ -175,7 +191,6 @@ body{
 }
 .banner-section{
   width: 100%;
-  background-color: aqua;
   margin-bottom: 5rem;
   display: flex;
 }
@@ -225,7 +240,6 @@ body{
 .cta-section{
   width: 100%;
   height: 80vh;
-  background-color: dodgerblue;
   display: flex;
   flex-direction: column;
   align-items: center;
@@ -252,9 +266,13 @@ body{
   padding: 1rem 1.5rem;
   font-size: 1.5rem;
   letter-spacing: -1px;
-  background-color: #096909;
-  color: white;
+  background-color: #085a08;
+  color: #e2cdcd;
   font-weight: 600;
+  cursor: pointer;
+}
+.cta-button button:hover{
+  background-color: #043d04;
 }
 .cta-section ul{
   list-style-position: inside;
@@ -265,4 +283,43 @@ body{
 }
 .cta-section ul .list-style-none{
   list-style: none;
+}
+.footer-section{
+  width: 100%;
+  height: 50vh;
+  background-color: #05053f;
+}
+.logo-links{
+  display: flex;
+  justify-content: space-between;
+  padding: 10rem 5rem 7rem 5rem;
+}
+.social-links h3{
+  font-size: 1.5rem;
+  margin-bottom: 1.5rem;
+  letter-spacing: -1px;
+  color: #dfc7c7;
+}
+.logo-links .social-links ul li img{
+  height: 2.5rem;
+  background-color: #ebe5d9;
+  border-radius: 50%;
+}
+.logo-links .social-links ul{
+  list-style: none;
+  display: flex;
+  gap: 1rem;
+}
+.footer-section p{
+  font-size: 1.5rem;
+  text-align: center;
+  padding-top: 3rem;
+  letter-spacing: -1px;
+  color: #ddd1d1;
+}
+.footer-section p .copy-right-symbol{
+  margin-right: 0.5rem;
+}
+.footer-section hr{
+  margin: 0 5rem;
 }
